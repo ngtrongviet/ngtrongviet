@@ -1,28 +1,11 @@
-<h2 align="center">Hi 👋, I'm Viet Nguyen Trong </h2>
-<p align="center">
-  <h3 align="center">A computer science student from Vietnam 🇻🇳 </h3>
-</p>
+# Hi there 👋, I'm Viet Nguyen Trong  
 
-<br />
+🎓 First-year Computer Science & Statistics student at the University of Sydney  
+🤖 Passionate about Artificial Intelligence, Machine Learning, and Data Science  
 
-![](https://komarev.com/ghpvc/?username=ngtrongviet&style=flat-square)
-
-## 📫 How to reach me:
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/viet-nguyen-trong-423392296" target="_blank">
-    <img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/>
-  </a> 
-  <a href="https://www.facebook.com/trongviet.nguyen.180/" alt="Facebook">
-    <img src="https://img.icons8.com/fluent/48/000000/facebook-new.png" target="_blank" />
-  </a> 
-  <a href="https://github.com/ngtrongviet" alt="Github">
-    <img src="https://img.icons8.com/fluent/48/000000/github.png"/>
-  </a> 
-  <a href="mailto:vietnguyentrong2006@gmail.com" alt="Email">
-    <img src="https://img.icons8.com/fluent/48/000000/mailing.png"/>
-  </a>
-</p>
+## 📫 Let’s Connect  
+- LinkedIn: [Trong Viet Nguyen](https://www.linkedin.com/in/ngtrongviet/)  
+- Email: vietnguyentrong2006@gmail.com
 
 ## Activities:
 
