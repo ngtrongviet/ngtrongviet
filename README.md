@@ -1,9 +1,9 @@
-# Hi there 👋, I'm Viet Nguyen Trong  
+# Hi there, I'm Trong Viet Nguyen
 
-🎓 First-year Computer Science & Statistics student at the University of Sydney  
+🎓 Second-year Computer Science & Statistics student at the University of Sydney  
 🤖 Passionate about Artificial Intelligence, Machine Learning, and Data Science  
 
-## 📫 Let’s Connect  
+## Let’s Connect  
 - LinkedIn: [Trong Viet Nguyen](https://www.linkedin.com/in/ngtrongviet/)  
 - Email: vietnguyentrong2006@gmail.com
 
