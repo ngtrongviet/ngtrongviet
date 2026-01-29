@@ -1,7 +1,6 @@
 # Hi there, I'm Trong Viet Nguyen
-
-🎓 Second-year Computer Science & Statistics student at the University of Sydney  
-🤖 Passionate about Artificial Intelligence, Machine Learning, and Data Science  
+- Second-year Computer Science & Statistics student at the University of Sydney  
+- Passionate about Mathematics, Machine Learning, and Large Language Models
 
 ## Let’s Connect  
 - LinkedIn: [Trong Viet Nguyen](https://www.linkedin.com/in/ngtrongviet/)  
