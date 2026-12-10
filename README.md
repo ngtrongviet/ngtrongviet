@@ -6,6 +6,6 @@ I work at the intersection of **machine learning, optimization, and software eng
 
 ### Research Interests
 
-- **Machine Learning** — LLMs, Federated Learning, parameter-efficient fine-tuning.
-- **Optimization** — Bayesian Optimization, evolutionary algorithms, black-box optimization.
-- **Systems** — C++, Linux, concurrency, distributed systems, and performance engineering.
+- **Machine Learning** - LLMs, Federated Learning, parameter-efficient fine-tuning.
+- **Optimization** - Bayesian Optimization, evolutionary algorithms, black-box optimization.
+- **Systems** - C++, Linux, concurrency, distributed systems, and performance engineering.
