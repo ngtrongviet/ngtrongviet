@@ -1,4 +1,4 @@
-# Hi, I'm Trong Viet Nguyen
+# Hi, I'm Viet Nguyen
 
 **Advanced Computing student at the University of Sydney** - Computer Science & Statistics
 
