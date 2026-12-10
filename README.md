@@ -1,23 +1,11 @@
-# Hi there, I'm Trong Viet Nguyen
-- Second-year Computer Science & Statistics student at the University of Sydney  
-- Passionate about Mathematics, Machine Learning, and Large Language Models
+# Hi, I'm Trong Viet Nguyen
 
-## Let’s Connect  
-- LinkedIn: [Trong Viet Nguyen](https://www.linkedin.com/in/ngtrongviet/)  
-- Email: vietnguyentrong2006@gmail.com
+**Advanced Computing student at the University of Sydney** - Computer Science & Statistics
 
-## Activities:
+I work at the intersection of **machine learning, optimization, and software engineering**, with interests in building efficient systems and developing practical AI methods.
 
-<table style="width:100%;">
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ngtrongviet&bg_color=FFFFFF00&text_color=179fa3&layout=compact&hide=CSS&langs_count=10&custom_title=Most%20Used%20Languages" alt="ngtrongviet"/>
-      <img src="https://github-readme-stats.vercel.app/api?username=ngtrongviet&bg_color=FFFFFF00&text_color=179fa3&show_icons=true&count_private=true&include_all_commits=true&custom_title=Activities%20on%20Github" alt="ngtrongviet" />
-    </td>
-    <td>
-      <p align="center"> 
-        <img src="https://cdn.dribbble.com/users/1059583/screenshots/4171367/coding-freak.gif" alt="dev" width="100%"/>
-      </p>
-    </td>
-  </tr>
-</table>
+### Research Interests
+
+- **Machine Learning** — LLMs, Federated Learning, parameter-efficient fine-tuning.
+- **Optimization** — Bayesian Optimization, evolutionary algorithms, black-box optimization.
+- **Systems** — C++, Linux, concurrency, distributed systems, and performance engineering.
