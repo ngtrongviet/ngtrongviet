@@ -1,6 +1,6 @@
 # Hi, I'm Viet Nguyen
 
-**Advanced Computing student at the University of Sydney** - Computer Science & Statistics
+**Computer Science & Statistics student at the University of Sydney** 
 
 I work at the intersection of **machine learning, optimization, and software engineering**, with interests in building efficient systems and developing practical AI methods.
 
